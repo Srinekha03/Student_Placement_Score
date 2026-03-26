@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Placement Analysis Output</title>
+    <style>
+        body {
+            font-family: Consolas, monospace;
+            padding: 20px;
+            background: #f8f9fa;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        .box {
+            background: #ffffff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+        }
+        pre {
+            background: #f4f6f7;
+            padding: 10px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+
+<h1>📊 Placement Analysis Output</h1>
+
+<div class="box">
+    <h2>Total Students</h2>
+    <p>{{ data.total_students }}</p>
+</div>
+
+<div class="box">
+    <h2>Placement Rate (%)</h2>
+    <p>{{ "%.2f"|format(data.placement_rate) }}</p>
+</div>
+
+<div class="box">
+    <h2>Total Features</h2>
+    <p>{{ data.total_features }}</p>
+</div>
+
+<div class="box">
+    <h2>Numeric Summary</h2>
+    <pre>{{ data.numeric_summary | tojson(indent=2) }}</pre>
+</div>
+
+<div class="box">
+    <h2>Categorical Summary</h2>
+    <pre>{{ data.categorical_summary | tojson(indent=2) }}</pre>
+</div>
+
+<div class="box">
+    <h2>Correlations</h2>
+    <pre>{{ data.correlations | tojson(indent=2) }}</pre>
+</div>
+
+</body>
+</html>

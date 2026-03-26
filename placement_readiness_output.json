@@ -1,0 +1,7009 @@
+{
+  "total_students": 1000,
+  "ready_students_count": 6,
+  "not_ready_students_count": 994,
+  "ready_students": [
+    {
+      "student_id": "STU0204",
+      "attendance": 88,
+      "cgpa": 8.73,
+      "score": 71.1,
+      "status": "READY"
+    },
+    {
+      "student_id": "STU0422",
+      "attendance": 87,
+      "cgpa": 7.11,
+      "score": 70.33,
+      "status": "READY"
+    },
+    {
+      "student_id": "STU0615",
+      "attendance": 78,
+      "cgpa": 8.03,
+      "score": 72.99,
+      "status": "READY"
+    },
+    {
+      "student_id": "STU0625",
+      "attendance": 100,
+      "cgpa": 9.48,
+      "score": 71.28,
+      "status": "READY"
+    },
+    {
+      "student_id": "STU0728",
+      "attendance": 77,
+      "cgpa": 8.48,
+      "score": 70.55,
+      "status": "READY"
+    },
+    {
+      "student_id": "STU0895",
+      "attendance": 87,
+      "cgpa": 6.73,
+      "score": 70.57,
+      "status": "READY"
+    }
+  ],
+  "not_ready_students": [
+    {
+      "student_id": "STU0001",
+      "attendance": 87,
+      "cgpa": 4.91,
+      "score": 55.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0002",
+      "attendance": 76,
+      "cgpa": 6.17,
+      "score": 60.53,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0003",
+      "attendance": 79,
+      "cgpa": 6.7,
+      "score": 58.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0004",
+      "attendance": 76,
+      "cgpa": 9.47,
+      "score": 54.53,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0005",
+      "attendance": 79,
+      "cgpa": 7.87,
+      "score": 51.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0006",
+      "attendance": 76,
+      "cgpa": 5.6,
+      "score": 61.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0007",
+      "attendance": 74,
+      "cgpa": 7.78,
+      "score": 58.18,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0008",
+      "attendance": 72,
+      "cgpa": 5.34,
+      "score": 52.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0009",
+      "attendance": 78,
+      "cgpa": 8.5,
+      "score": 54.05,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0010",
+      "attendance": 90,
+      "cgpa": 6.63,
+      "score": 59.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0011",
+      "attendance": 86,
+      "cgpa": 7.09,
+      "score": 48.88,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0012",
+      "attendance": 64,
+      "cgpa": 8.79,
+      "score": 53.56,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0013",
+      "attendance": 75,
+      "cgpa": 5.66,
+      "score": 54.2,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0014",
+      "attendance": 73,
+      "cgpa": 5.52,
+      "score": 49.61,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0015",
+      "attendance": 64,
+      "cgpa": 6.5,
+      "score": 56.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0016",
+      "attendance": 82,
+      "cgpa": 8.45,
+      "score": 48.29,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0017",
+      "attendance": 79,
+      "cgpa": 5.38,
+      "score": 53.39,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0018",
+      "attendance": 100,
+      "cgpa": 3.8,
+      "score": 52.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0019",
+      "attendance": 76,
+      "cgpa": 6.66,
+      "score": 47.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0020",
+      "attendance": 72,
+      "cgpa": 7.86,
+      "score": 48.62,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0021",
+      "attendance": 71,
+      "cgpa": 8.64,
+      "score": 66.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0022",
+      "attendance": 75,
+      "cgpa": 6.64,
+      "score": 53.59,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0023",
+      "attendance": 85,
+      "cgpa": 6.71,
+      "score": 52.17,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0024",
+      "attendance": 87,
+      "cgpa": 8.58,
+      "score": 55.39,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0025",
+      "attendance": 100,
+      "cgpa": 4.96,
+      "score": 48.94,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0026",
+      "attendance": 67,
+      "cgpa": 6.73,
+      "score": 56.52,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0027",
+      "attendance": 80,
+      "cgpa": 7.43,
+      "score": 55.52,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0028",
+      "attendance": 73,
+      "cgpa": 7.74,
+      "score": 65.33,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0029",
+      "attendance": 83,
+      "cgpa": 6.59,
+      "score": 49.19,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0030",
+      "attendance": 93,
+      "cgpa": 7.24,
+      "score": 60.17,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0031",
+      "attendance": 88,
+      "cgpa": 4.21,
+      "score": 52.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0032",
+      "attendance": 67,
+      "cgpa": 6.41,
+      "score": 53.02,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0033",
+      "attendance": 86,
+      "cgpa": 7.74,
+      "score": 55.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0034",
+      "attendance": 58,
+      "cgpa": 6.02,
+      "score": 50.14,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0035",
+      "attendance": 56,
+      "cgpa": 7.27,
+      "score": 56.74,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0036",
+      "attendance": 77,
+      "cgpa": 7.74,
+      "score": 54.8,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0037",
+      "attendance": 86,
+      "cgpa": 6.79,
+      "score": 46.3,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0038",
+      "attendance": 83,
+      "cgpa": 7.4,
+      "score": 51.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0039",
+      "attendance": 99,
+      "cgpa": 6.04,
+      "score": 55.48,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0040",
+      "attendance": 81,
+      "cgpa": 6.95,
+      "score": 60.45,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0041",
+      "attendance": 78,
+      "cgpa": 7.93,
+      "score": 69.52,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0042",
+      "attendance": 91,
+      "cgpa": 7.39,
+      "score": 49.83,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0043",
+      "attendance": 76,
+      "cgpa": 6.5,
+      "score": 58.16,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0044",
+      "attendance": 83,
+      "cgpa": 7.47,
+      "score": 58.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0045",
+      "attendance": 84,
+      "cgpa": 8.06,
+      "score": 55.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0046",
+      "attendance": 70,
+      "cgpa": 4.74,
+      "score": 53.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0047",
+      "attendance": 83,
+      "cgpa": 8.59,
+      "score": 57.93,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0048",
+      "attendance": 100,
+      "cgpa": 6.8,
+      "score": 63.37,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0049",
+      "attendance": 91,
+      "cgpa": 7.71,
+      "score": 52.12,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0050",
+      "attendance": 71,
+      "cgpa": 8.64,
+      "score": 50.12,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0051",
+      "attendance": 100,
+      "cgpa": 5.55,
+      "score": 59.61,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0052",
+      "attendance": 86,
+      "cgpa": 6.35,
+      "score": 57.97,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0053",
+      "attendance": 84,
+      "cgpa": 6.85,
+      "score": 52.92,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0054",
+      "attendance": 79,
+      "cgpa": 6.26,
+      "score": 61.62,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0055",
+      "attendance": 86,
+      "cgpa": 9.28,
+      "score": 56.6,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0056",
+      "attendance": 81,
+      "cgpa": 6.17,
+      "score": 57.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0057",
+      "attendance": 80,
+      "cgpa": 6.53,
+      "score": 59.26,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0058",
+      "attendance": 78,
+      "cgpa": 7.45,
+      "score": 56.29,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0059",
+      "attendance": 89,
+      "cgpa": 5.76,
+      "score": 53.31,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0060",
+      "attendance": 88,
+      "cgpa": 6.73,
+      "score": 60.31,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0061",
+      "attendance": 78,
+      "cgpa": 7.58,
+      "score": 60.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0062",
+      "attendance": 64,
+      "cgpa": 6.8,
+      "score": 49.0,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0063",
+      "attendance": 80,
+      "cgpa": 7.09,
+      "score": 54.88,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0064",
+      "attendance": 72,
+      "cgpa": 6.56,
+      "score": 45.04,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0065",
+      "attendance": 75,
+      "cgpa": 5.38,
+      "score": 50.02,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0066",
+      "attendance": 78,
+      "cgpa": 7.59,
+      "score": 60.41,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0067",
+      "attendance": 69,
+      "cgpa": 9.31,
+      "score": 52.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0068",
+      "attendance": 63,
+      "cgpa": 7.22,
+      "score": 63.66,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0069",
+      "attendance": 82,
+      "cgpa": 7.47,
+      "score": 61.48,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0070",
+      "attendance": 80,
+      "cgpa": 8.03,
+      "score": 57.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0071",
+      "attendance": 79,
+      "cgpa": 5.68,
+      "score": 45.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0072",
+      "attendance": 85,
+      "cgpa": 9.24,
+      "score": 69.48,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0073",
+      "attendance": 73,
+      "cgpa": 7.44,
+      "score": 51.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0074",
+      "attendance": 83,
+      "cgpa": 9.16,
+      "score": 56.41,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0075",
+      "attendance": 93,
+      "cgpa": 6.32,
+      "score": 41.66,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0076",
+      "attendance": 77,
+      "cgpa": 9.38,
+      "score": 63.13,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0077",
+      "attendance": 98,
+      "cgpa": 8.13,
+      "score": 53.1,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0078",
+      "attendance": 80,
+      "cgpa": 7.86,
+      "score": 54.41,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0079",
+      "attendance": 71,
+      "cgpa": 7.48,
+      "score": 64.55,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0080",
+      "attendance": 88,
+      "cgpa": 6.9,
+      "score": 50.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0081",
+      "attendance": 78,
+      "cgpa": 8.64,
+      "score": 59.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0082",
+      "attendance": 90,
+      "cgpa": 7.37,
+      "score": 54.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0083",
+      "attendance": 84,
+      "cgpa": 4.84,
+      "score": 54.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0084",
+      "attendance": 76,
+      "cgpa": 5.86,
+      "score": 47.2,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0085",
+      "attendance": 95,
+      "cgpa": 6.98,
+      "score": 47.44,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0086",
+      "attendance": 75,
+      "cgpa": 7.57,
+      "score": 45.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0087",
+      "attendance": 58,
+      "cgpa": 7.13,
+      "score": 59.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0088",
+      "attendance": 88,
+      "cgpa": 8.66,
+      "score": 53.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0089",
+      "attendance": 83,
+      "cgpa": 4.86,
+      "score": 49.31,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0090",
+      "attendance": 92,
+      "cgpa": 7.37,
+      "score": 59.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0091",
+      "attendance": 71,
+      "cgpa": 5.02,
+      "score": 55.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0092",
+      "attendance": 77,
+      "cgpa": 8.11,
+      "score": 63.44,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0093",
+      "attendance": 76,
+      "cgpa": 7.09,
+      "score": 47.93,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0094",
+      "attendance": 89,
+      "cgpa": 7.7,
+      "score": 46.05,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0095",
+      "attendance": 86,
+      "cgpa": 6.16,
+      "score": 56.04,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0096",
+      "attendance": 82,
+      "cgpa": 8.74,
+      "score": 50.96,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0097",
+      "attendance": 82,
+      "cgpa": 8.45,
+      "score": 65.13,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0098",
+      "attendance": 68,
+      "cgpa": 7.9,
+      "score": 52.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0099",
+      "attendance": 87,
+      "cgpa": 7.04,
+      "score": 60.17,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0100",
+      "attendance": 87,
+      "cgpa": 7.9,
+      "score": 60.89,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0101",
+      "attendance": 100,
+      "cgpa": 6.35,
+      "score": 52.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0102",
+      "attendance": 84,
+      "cgpa": 8.23,
+      "score": 49.15,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0103",
+      "attendance": 86,
+      "cgpa": 9.18,
+      "score": 55.23,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0104",
+      "attendance": 84,
+      "cgpa": 8.48,
+      "score": 51.55,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0105",
+      "attendance": 73,
+      "cgpa": 6.32,
+      "score": 59.51,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0106",
+      "attendance": 92,
+      "cgpa": 7.63,
+      "score": 50.63,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0107",
+      "attendance": 79,
+      "cgpa": 5.65,
+      "score": 64.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0108",
+      "attendance": 78,
+      "cgpa": 7.89,
+      "score": 56.51,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0109",
+      "attendance": 78,
+      "cgpa": 7.74,
+      "score": 55.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0110",
+      "attendance": 79,
+      "cgpa": 4.96,
+      "score": 56.57,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0111",
+      "attendance": 75,
+      "cgpa": 5.81,
+      "score": 46.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0112",
+      "attendance": 82,
+      "cgpa": 6.86,
+      "score": 52.73,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0113",
+      "attendance": 79,
+      "cgpa": 6.84,
+      "score": 51.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0114",
+      "attendance": 78,
+      "cgpa": 5.75,
+      "score": 54.97,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0115",
+      "attendance": 84,
+      "cgpa": 7.67,
+      "score": 54.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0116",
+      "attendance": 80,
+      "cgpa": 7.5,
+      "score": 54.47,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0117",
+      "attendance": 74,
+      "cgpa": 6.97,
+      "score": 56.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0118",
+      "attendance": 72,
+      "cgpa": 6.29,
+      "score": 51.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0119",
+      "attendance": 80,
+      "cgpa": 8.46,
+      "score": 63.15,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0120",
+      "attendance": 72,
+      "cgpa": 9.19,
+      "score": 57.88,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0121",
+      "attendance": 71,
+      "cgpa": 6.62,
+      "score": 65.98,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0122",
+      "attendance": 71,
+      "cgpa": 6.47,
+      "score": 50.06,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0123",
+      "attendance": 82,
+      "cgpa": 7.79,
+      "score": 57.14,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0124",
+      "attendance": 91,
+      "cgpa": 6.77,
+      "score": 42.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0125",
+      "attendance": 83,
+      "cgpa": 7.03,
+      "score": 52.63,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0126",
+      "attendance": 88,
+      "cgpa": 8.09,
+      "score": 60.19,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0127",
+      "attendance": 79,
+      "cgpa": 4.91,
+      "score": 53.17,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0128",
+      "attendance": 81,
+      "cgpa": 8.78,
+      "score": 54.23,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0129",
+      "attendance": 96,
+      "cgpa": 7.29,
+      "score": 54.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0130",
+      "attendance": 88,
+      "cgpa": 6.71,
+      "score": 55.23,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0131",
+      "attendance": 89,
+      "cgpa": 7.09,
+      "score": 54.62,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0132",
+      "attendance": 77,
+      "cgpa": 7.15,
+      "score": 49.13,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0133",
+      "attendance": 79,
+      "cgpa": 5.12,
+      "score": 56.03,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0134",
+      "attendance": 84,
+      "cgpa": 8.99,
+      "score": 67.25,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0135",
+      "attendance": 73,
+      "cgpa": 7.25,
+      "score": 49.5,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0136",
+      "attendance": 56,
+      "cgpa": 7.73,
+      "score": 67.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0137",
+      "attendance": 83,
+      "cgpa": 8.34,
+      "score": 49.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0138",
+      "attendance": 89,
+      "cgpa": 5.97,
+      "score": 61.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0139",
+      "attendance": 80,
+      "cgpa": 7.77,
+      "score": 53.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0140",
+      "attendance": 74,
+      "cgpa": 6.88,
+      "score": 53.13,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0141",
+      "attendance": 76,
+      "cgpa": 8.22,
+      "score": 68.4,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0142",
+      "attendance": 59,
+      "cgpa": 4.65,
+      "score": 53.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0143",
+      "attendance": 76,
+      "cgpa": 7.08,
+      "score": 50.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0144",
+      "attendance": 68,
+      "cgpa": 6.48,
+      "score": 58.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0145",
+      "attendance": 73,
+      "cgpa": 7.72,
+      "score": 53.98,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0146",
+      "attendance": 68,
+      "cgpa": 7.76,
+      "score": 58.88,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0147",
+      "attendance": 67,
+      "cgpa": 6.35,
+      "score": 45.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0148",
+      "attendance": 69,
+      "cgpa": 6.35,
+      "score": 48.92,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0149",
+      "attendance": 86,
+      "cgpa": 7.07,
+      "score": 65.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0150",
+      "attendance": 74,
+      "cgpa": 6.12,
+      "score": 50.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0151",
+      "attendance": 68,
+      "cgpa": 8.21,
+      "score": 58.75,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0152",
+      "attendance": 87,
+      "cgpa": 6.76,
+      "score": 52.25,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0153",
+      "attendance": 81,
+      "cgpa": 3.71,
+      "score": 41.75,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0154",
+      "attendance": 56,
+      "cgpa": 6.75,
+      "score": 51.18,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0155",
+      "attendance": 89,
+      "cgpa": 5.95,
+      "score": 58.55,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0156",
+      "attendance": 80,
+      "cgpa": 5.24,
+      "score": 46.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0157",
+      "attendance": 87,
+      "cgpa": 5.72,
+      "score": 57.4,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0158",
+      "attendance": 77,
+      "cgpa": 7.33,
+      "score": 58.78,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0159",
+      "attendance": 96,
+      "cgpa": 8.79,
+      "score": 55.83,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0160",
+      "attendance": 76,
+      "cgpa": 7.58,
+      "score": 64.02,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0161",
+      "attendance": 53,
+      "cgpa": 6.47,
+      "score": 39.9,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0162",
+      "attendance": 71,
+      "cgpa": 7.75,
+      "score": 55.97,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0163",
+      "attendance": 85,
+      "cgpa": 6.65,
+      "score": 51.5,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0164",
+      "attendance": 81,
+      "cgpa": 6.37,
+      "score": 48.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0165",
+      "attendance": 78,
+      "cgpa": 5.81,
+      "score": 66.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0166",
+      "attendance": 70,
+      "cgpa": 5.1,
+      "score": 59.53,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0167",
+      "attendance": 80,
+      "cgpa": 6.73,
+      "score": 56.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0168",
+      "attendance": 79,
+      "cgpa": 7.39,
+      "score": 66.46,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0169",
+      "attendance": 79,
+      "cgpa": 7.08,
+      "score": 58.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0170",
+      "attendance": 85,
+      "cgpa": 6.7,
+      "score": 57.63,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0171",
+      "attendance": 81,
+      "cgpa": 6.07,
+      "score": 56.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0172",
+      "attendance": 77,
+      "cgpa": 7.93,
+      "score": 57.47,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0173",
+      "attendance": 69,
+      "cgpa": 5.62,
+      "score": 50.08,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0174",
+      "attendance": 93,
+      "cgpa": 8.13,
+      "score": 66.52,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0175",
+      "attendance": 99,
+      "cgpa": 6.0,
+      "score": 49.42,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0176",
+      "attendance": 97,
+      "cgpa": 6.3,
+      "score": 65.0,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0177",
+      "attendance": 86,
+      "cgpa": 5.44,
+      "score": 55.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0178",
+      "attendance": 63,
+      "cgpa": 6.6,
+      "score": 51.53,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0179",
+      "attendance": 62,
+      "cgpa": 8.37,
+      "score": 63.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0180",
+      "attendance": 74,
+      "cgpa": 7.82,
+      "score": 67.51,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0181",
+      "attendance": 79,
+      "cgpa": 8.37,
+      "score": 57.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0182",
+      "attendance": 79,
+      "cgpa": 7.83,
+      "score": 56.26,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0183",
+      "attendance": 81,
+      "cgpa": 5.88,
+      "score": 57.13,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0184",
+      "attendance": 66,
+      "cgpa": 6.8,
+      "score": 50.74,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0185",
+      "attendance": 96,
+      "cgpa": 6.26,
+      "score": 42.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0186",
+      "attendance": 95,
+      "cgpa": 8.8,
+      "score": 64.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0187",
+      "attendance": 66,
+      "cgpa": 5.76,
+      "score": 48.41,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0188",
+      "attendance": 61,
+      "cgpa": 8.27,
+      "score": 53.79,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0189",
+      "attendance": 79,
+      "cgpa": 8.27,
+      "score": 52.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0190",
+      "attendance": 92,
+      "cgpa": 9.4,
+      "score": 48.37,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0191",
+      "attendance": 79,
+      "cgpa": 6.71,
+      "score": 43.59,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0192",
+      "attendance": 82,
+      "cgpa": 8.05,
+      "score": 60.55,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0193",
+      "attendance": 75,
+      "cgpa": 9.94,
+      "score": 57.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0194",
+      "attendance": 81,
+      "cgpa": 6.46,
+      "score": 51.83,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0195",
+      "attendance": 89,
+      "cgpa": 5.36,
+      "score": 53.25,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0196",
+      "attendance": 84,
+      "cgpa": 4.94,
+      "score": 55.91,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0197",
+      "attendance": 85,
+      "cgpa": 8.06,
+      "score": 49.73,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0198",
+      "attendance": 63,
+      "cgpa": 4.94,
+      "score": 48.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0199",
+      "attendance": 100,
+      "cgpa": 6.75,
+      "score": 49.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0200",
+      "attendance": 63,
+      "cgpa": 7.72,
+      "score": 66.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0201",
+      "attendance": 81,
+      "cgpa": 7.42,
+      "score": 60.51,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0202",
+      "attendance": 78,
+      "cgpa": 7.71,
+      "score": 62.59,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0203",
+      "attendance": 78,
+      "cgpa": 7.47,
+      "score": 55.9,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0205",
+      "attendance": 72,
+      "cgpa": 6.06,
+      "score": 50.94,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0206",
+      "attendance": 75,
+      "cgpa": 6.39,
+      "score": 52.3,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0207",
+      "attendance": 68,
+      "cgpa": 6.27,
+      "score": 51.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0208",
+      "attendance": 91,
+      "cgpa": 8.2,
+      "score": 61.0,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0209",
+      "attendance": 82,
+      "cgpa": 8.28,
+      "score": 53.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0210",
+      "attendance": 86,
+      "cgpa": 7.74,
+      "score": 67.33,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0211",
+      "attendance": 88,
+      "cgpa": 8.62,
+      "score": 58.24,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0212",
+      "attendance": 99,
+      "cgpa": 5.79,
+      "score": 56.98,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0213",
+      "attendance": 98,
+      "cgpa": 9.2,
+      "score": 64.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0214",
+      "attendance": 83,
+      "cgpa": 9.03,
+      "score": 64.31,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0215",
+      "attendance": 81,
+      "cgpa": 8.08,
+      "score": 55.02,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0216",
+      "attendance": 74,
+      "cgpa": 9.34,
+      "score": 66.96,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0217",
+      "attendance": 87,
+      "cgpa": 5.21,
+      "score": 48.23,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0218",
+      "attendance": 87,
+      "cgpa": 6.57,
+      "score": 54.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0219",
+      "attendance": 72,
+      "cgpa": 6.32,
+      "score": 57.08,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0220",
+      "attendance": 87,
+      "cgpa": 8.07,
+      "score": 53.27,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0221",
+      "attendance": 90,
+      "cgpa": 5.94,
+      "score": 50.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0222",
+      "attendance": 68,
+      "cgpa": 8.11,
+      "score": 53.44,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0223",
+      "attendance": 81,
+      "cgpa": 8.84,
+      "score": 55.12,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0224",
+      "attendance": 79,
+      "cgpa": 8.03,
+      "score": 44.57,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0225",
+      "attendance": 79,
+      "cgpa": 7.54,
+      "score": 45.48,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0226",
+      "attendance": 70,
+      "cgpa": 6.01,
+      "score": 59.33,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0227",
+      "attendance": 61,
+      "cgpa": 6.18,
+      "score": 54.07,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0228",
+      "attendance": 72,
+      "cgpa": 8.7,
+      "score": 56.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0229",
+      "attendance": 71,
+      "cgpa": 8.14,
+      "score": 43.48,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0230",
+      "attendance": 83,
+      "cgpa": 7.15,
+      "score": 66.45,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0231",
+      "attendance": 83,
+      "cgpa": 6.7,
+      "score": 53.42,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0232",
+      "attendance": 83,
+      "cgpa": 4.77,
+      "score": 48.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0233",
+      "attendance": 66,
+      "cgpa": 5.91,
+      "score": 55.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0234",
+      "attendance": 68,
+      "cgpa": 9.49,
+      "score": 66.25,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0235",
+      "attendance": 73,
+      "cgpa": 5.66,
+      "score": 62.04,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0236",
+      "attendance": 80,
+      "cgpa": 7.43,
+      "score": 59.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0237",
+      "attendance": 76,
+      "cgpa": 8.41,
+      "score": 57.28,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0238",
+      "attendance": 83,
+      "cgpa": 5.69,
+      "score": 48.83,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0239",
+      "attendance": 89,
+      "cgpa": 7.42,
+      "score": 57.14,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0240",
+      "attendance": 70,
+      "cgpa": 8.33,
+      "score": 66.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0241",
+      "attendance": 70,
+      "cgpa": 7.21,
+      "score": 55.59,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0242",
+      "attendance": 81,
+      "cgpa": 10.0,
+      "score": 52.53,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0243",
+      "attendance": 79,
+      "cgpa": 5.2,
+      "score": 58.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0244",
+      "attendance": 87,
+      "cgpa": 8.47,
+      "score": 58.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0245",
+      "attendance": 80,
+      "cgpa": 6.99,
+      "score": 45.14,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0246",
+      "attendance": 97,
+      "cgpa": 8.13,
+      "score": 54.1,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0247",
+      "attendance": 64,
+      "cgpa": 7.73,
+      "score": 45.94,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0248",
+      "attendance": 88,
+      "cgpa": 6.32,
+      "score": 59.35,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0249",
+      "attendance": 81,
+      "cgpa": 7.47,
+      "score": 62.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0250",
+      "attendance": 65,
+      "cgpa": 4.97,
+      "score": 52.27,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0251",
+      "attendance": 59,
+      "cgpa": 7.92,
+      "score": 69.19,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0252",
+      "attendance": 68,
+      "cgpa": 7.56,
+      "score": 58.09,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0253",
+      "attendance": 92,
+      "cgpa": 7.97,
+      "score": 49.79,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0254",
+      "attendance": 90,
+      "cgpa": 8.47,
+      "score": 56.48,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0255",
+      "attendance": 78,
+      "cgpa": 7.64,
+      "score": 65.27,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0256",
+      "attendance": 76,
+      "cgpa": 7.38,
+      "score": 58.07,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0257",
+      "attendance": 71,
+      "cgpa": 6.14,
+      "score": 57.59,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0258",
+      "attendance": 78,
+      "cgpa": 6.35,
+      "score": 57.71,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0259",
+      "attendance": 75,
+      "cgpa": 8.62,
+      "score": 59.19,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0260",
+      "attendance": 97,
+      "cgpa": 8.92,
+      "score": 63.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0261",
+      "attendance": 67,
+      "cgpa": 6.91,
+      "score": 46.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0262",
+      "attendance": 83,
+      "cgpa": 7.26,
+      "score": 51.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0263",
+      "attendance": 97,
+      "cgpa": 6.11,
+      "score": 44.28,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0264",
+      "attendance": 87,
+      "cgpa": 8.61,
+      "score": 51.33,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0265",
+      "attendance": 68,
+      "cgpa": 8.0,
+      "score": 57.79,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0266",
+      "attendance": 64,
+      "cgpa": 9.53,
+      "score": 52.21,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0267",
+      "attendance": 82,
+      "cgpa": 6.15,
+      "score": 56.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0268",
+      "attendance": 81,
+      "cgpa": 6.75,
+      "score": 46.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0269",
+      "attendance": 92,
+      "cgpa": 7.48,
+      "score": 50.07,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0270",
+      "attendance": 85,
+      "cgpa": 7.98,
+      "score": 56.97,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0271",
+      "attendance": 75,
+      "cgpa": 6.94,
+      "score": 60.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0272",
+      "attendance": 74,
+      "cgpa": 6.15,
+      "score": 44.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0273",
+      "attendance": 66,
+      "cgpa": 8.26,
+      "score": 65.94,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0274",
+      "attendance": 81,
+      "cgpa": 8.07,
+      "score": 62.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0275",
+      "attendance": 65,
+      "cgpa": 6.1,
+      "score": 43.79,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0276",
+      "attendance": 89,
+      "cgpa": 8.83,
+      "score": 55.73,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0277",
+      "attendance": 85,
+      "cgpa": 8.6,
+      "score": 69.21,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0278",
+      "attendance": 85,
+      "cgpa": 7.36,
+      "score": 52.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0279",
+      "attendance": 66,
+      "cgpa": 7.3,
+      "score": 55.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0280",
+      "attendance": 78,
+      "cgpa": 7.86,
+      "score": 63.78,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0281",
+      "attendance": 76,
+      "cgpa": 6.17,
+      "score": 49.37,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0282",
+      "attendance": 81,
+      "cgpa": 7.24,
+      "score": 54.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0283",
+      "attendance": 85,
+      "cgpa": 4.62,
+      "score": 59.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0284",
+      "attendance": 74,
+      "cgpa": 8.25,
+      "score": 51.29,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0285",
+      "attendance": 75,
+      "cgpa": 5.33,
+      "score": 59.94,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0286",
+      "attendance": 86,
+      "cgpa": 9.0,
+      "score": 58.63,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0287",
+      "attendance": 68,
+      "cgpa": 6.8,
+      "score": 54.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0288",
+      "attendance": 72,
+      "cgpa": 6.95,
+      "score": 63.13,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0289",
+      "attendance": 80,
+      "cgpa": 6.45,
+      "score": 55.24,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0290",
+      "attendance": 88,
+      "cgpa": 6.85,
+      "score": 54.18,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0291",
+      "attendance": 70,
+      "cgpa": 8.9,
+      "score": 56.0,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0292",
+      "attendance": 97,
+      "cgpa": 4.21,
+      "score": 63.59,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0293",
+      "attendance": 66,
+      "cgpa": 8.73,
+      "score": 53.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0294",
+      "attendance": 95,
+      "cgpa": 7.61,
+      "score": 54.17,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0295",
+      "attendance": 91,
+      "cgpa": 5.75,
+      "score": 42.92,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0296",
+      "attendance": 65,
+      "cgpa": 5.91,
+      "score": 52.23,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0297",
+      "attendance": 63,
+      "cgpa": 9.21,
+      "score": 53.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0298",
+      "attendance": 87,
+      "cgpa": 6.07,
+      "score": 62.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0299",
+      "attendance": 76,
+      "cgpa": 5.82,
+      "score": 57.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0300",
+      "attendance": 69,
+      "cgpa": 8.56,
+      "score": 58.09,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0301",
+      "attendance": 98,
+      "cgpa": 7.61,
+      "score": 54.17,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0302",
+      "attendance": 68,
+      "cgpa": 6.07,
+      "score": 57.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0303",
+      "attendance": 72,
+      "cgpa": 7.46,
+      "score": 65.62,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0304",
+      "attendance": 73,
+      "cgpa": 5.97,
+      "score": 57.43,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0305",
+      "attendance": 52,
+      "cgpa": 8.52,
+      "score": 67.19,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0306",
+      "attendance": 80,
+      "cgpa": 8.47,
+      "score": 58.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0307",
+      "attendance": 70,
+      "cgpa": 7.84,
+      "score": 62.06,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0308",
+      "attendance": 88,
+      "cgpa": 7.63,
+      "score": 49.15,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0309",
+      "attendance": 89,
+      "cgpa": 9.31,
+      "score": 58.7,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0310",
+      "attendance": 82,
+      "cgpa": 7.2,
+      "score": 67.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0311",
+      "attendance": 82,
+      "cgpa": 5.78,
+      "score": 57.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0312",
+      "attendance": 81,
+      "cgpa": 7.74,
+      "score": 56.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0313",
+      "attendance": 72,
+      "cgpa": 9.7,
+      "score": 68.05,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0314",
+      "attendance": 73,
+      "cgpa": 5.98,
+      "score": 60.92,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0315",
+      "attendance": 93,
+      "cgpa": 6.77,
+      "score": 57.74,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0316",
+      "attendance": 87,
+      "cgpa": 7.7,
+      "score": 57.63,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0317",
+      "attendance": 82,
+      "cgpa": 7.14,
+      "score": 54.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0318",
+      "attendance": 86,
+      "cgpa": 6.02,
+      "score": 48.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0319",
+      "attendance": 79,
+      "cgpa": 8.55,
+      "score": 64.76,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0320",
+      "attendance": 81,
+      "cgpa": 9.98,
+      "score": 62.97,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0321",
+      "attendance": 85,
+      "cgpa": 7.44,
+      "score": 54.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0322",
+      "attendance": 59,
+      "cgpa": 6.12,
+      "score": 55.51,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0323",
+      "attendance": 89,
+      "cgpa": 5.34,
+      "score": 53.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0324",
+      "attendance": 88,
+      "cgpa": 7.51,
+      "score": 63.81,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0325",
+      "attendance": 72,
+      "cgpa": 8.52,
+      "score": 54.66,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0326",
+      "attendance": 92,
+      "cgpa": 7.77,
+      "score": 50.16,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0327",
+      "attendance": 57,
+      "cgpa": 7.2,
+      "score": 48.16,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0328",
+      "attendance": 83,
+      "cgpa": 6.49,
+      "score": 61.62,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0329",
+      "attendance": 80,
+      "cgpa": 5.89,
+      "score": 54.51,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0330",
+      "attendance": 76,
+      "cgpa": 8.2,
+      "score": 59.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0331",
+      "attendance": 80,
+      "cgpa": 8.3,
+      "score": 62.63,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0332",
+      "attendance": 85,
+      "cgpa": 5.35,
+      "score": 57.55,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0333",
+      "attendance": 61,
+      "cgpa": 9.11,
+      "score": 58.96,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0334",
+      "attendance": 90,
+      "cgpa": 7.89,
+      "score": 54.3,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0335",
+      "attendance": 75,
+      "cgpa": 8.88,
+      "score": 57.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0336",
+      "attendance": 90,
+      "cgpa": 5.59,
+      "score": 50.3,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0337",
+      "attendance": 86,
+      "cgpa": 5.56,
+      "score": 55.57,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0338",
+      "attendance": 75,
+      "cgpa": 7.02,
+      "score": 48.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0339",
+      "attendance": 79,
+      "cgpa": 7.8,
+      "score": 54.89,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0340",
+      "attendance": 79,
+      "cgpa": 9.36,
+      "score": 59.46,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0341",
+      "attendance": 96,
+      "cgpa": 8.05,
+      "score": 58.45,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0342",
+      "attendance": 68,
+      "cgpa": 6.91,
+      "score": 56.91,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0343",
+      "attendance": 75,
+      "cgpa": 5.97,
+      "score": 58.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0344",
+      "attendance": 64,
+      "cgpa": 8.68,
+      "score": 52.76,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0345",
+      "attendance": 81,
+      "cgpa": 6.04,
+      "score": 45.59,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0346",
+      "attendance": 73,
+      "cgpa": 9.15,
+      "score": 61.18,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0347",
+      "attendance": 74,
+      "cgpa": 6.86,
+      "score": 45.25,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0348",
+      "attendance": 94,
+      "cgpa": 9.11,
+      "score": 57.44,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0349",
+      "attendance": 71,
+      "cgpa": 8.01,
+      "score": 55.96,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0350",
+      "attendance": 78,
+      "cgpa": 7.04,
+      "score": 51.27,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0351",
+      "attendance": 75,
+      "cgpa": 6.58,
+      "score": 52.55,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0352",
+      "attendance": 76,
+      "cgpa": 6.79,
+      "score": 54.93,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0353",
+      "attendance": 100,
+      "cgpa": 7.71,
+      "score": 58.7,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0354",
+      "attendance": 62,
+      "cgpa": 7.29,
+      "score": 52.19,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0355",
+      "attendance": 86,
+      "cgpa": 6.49,
+      "score": 50.3,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0356",
+      "attendance": 100,
+      "cgpa": 7.0,
+      "score": 39.79,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0357",
+      "attendance": 90,
+      "cgpa": 7.29,
+      "score": 43.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0358",
+      "attendance": 80,
+      "cgpa": 4.65,
+      "score": 54.45,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0359",
+      "attendance": 68,
+      "cgpa": 7.75,
+      "score": 49.5,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0360",
+      "attendance": 93,
+      "cgpa": 6.02,
+      "score": 65.61,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0361",
+      "attendance": 89,
+      "cgpa": 5.82,
+      "score": 42.98,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0362",
+      "attendance": 64,
+      "cgpa": 5.18,
+      "score": 51.02,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0363",
+      "attendance": 76,
+      "cgpa": 5.05,
+      "score": 57.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0364",
+      "attendance": 67,
+      "cgpa": 5.57,
+      "score": 46.74,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0365",
+      "attendance": 51,
+      "cgpa": 6.35,
+      "score": 60.61,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0366",
+      "attendance": 67,
+      "cgpa": 9.54,
+      "score": 65.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0367",
+      "attendance": 81,
+      "cgpa": 6.57,
+      "score": 57.27,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0368",
+      "attendance": 85,
+      "cgpa": 7.41,
+      "score": 49.07,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0369",
+      "attendance": 76,
+      "cgpa": 7.68,
+      "score": 56.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0370",
+      "attendance": 93,
+      "cgpa": 7.36,
+      "score": 53.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0371",
+      "attendance": 90,
+      "cgpa": 7.11,
+      "score": 49.91,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0372",
+      "attendance": 78,
+      "cgpa": 5.77,
+      "score": 52.27,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0373",
+      "attendance": 77,
+      "cgpa": 8.94,
+      "score": 55.48,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0374",
+      "attendance": 83,
+      "cgpa": 9.37,
+      "score": 62.74,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0375",
+      "attendance": 79,
+      "cgpa": 5.18,
+      "score": 58.81,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0376",
+      "attendance": 65,
+      "cgpa": 5.97,
+      "score": 50.74,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0377",
+      "attendance": 77,
+      "cgpa": 6.86,
+      "score": 64.15,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0378",
+      "attendance": 86,
+      "cgpa": 6.04,
+      "score": 51.75,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0379",
+      "attendance": 93,
+      "cgpa": 7.81,
+      "score": 56.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0380",
+      "attendance": 89,
+      "cgpa": 6.33,
+      "score": 47.73,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0381",
+      "attendance": 83,
+      "cgpa": 9.8,
+      "score": 51.89,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0382",
+      "attendance": 94,
+      "cgpa": 8.63,
+      "score": 53.94,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0383",
+      "attendance": 84,
+      "cgpa": 7.46,
+      "score": 54.2,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0384",
+      "attendance": 79,
+      "cgpa": 8.43,
+      "score": 57.57,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0385",
+      "attendance": 94,
+      "cgpa": 8.53,
+      "score": 54.31,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0386",
+      "attendance": 87,
+      "cgpa": 6.52,
+      "score": 46.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0387",
+      "attendance": 93,
+      "cgpa": 6.22,
+      "score": 65.4,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0388",
+      "attendance": 68,
+      "cgpa": 7.29,
+      "score": 60.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0389",
+      "attendance": 71,
+      "cgpa": 8.23,
+      "score": 59.31,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0390",
+      "attendance": 71,
+      "cgpa": 7.37,
+      "score": 46.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0391",
+      "attendance": 81,
+      "cgpa": 5.31,
+      "score": 47.96,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0392",
+      "attendance": 98,
+      "cgpa": 6.24,
+      "score": 47.8,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0393",
+      "attendance": 68,
+      "cgpa": 7.11,
+      "score": 50.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0394",
+      "attendance": 89,
+      "cgpa": 7.11,
+      "score": 65.96,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0395",
+      "attendance": 67,
+      "cgpa": 9.57,
+      "score": 57.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0396",
+      "attendance": 100,
+      "cgpa": 5.54,
+      "score": 47.12,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0397",
+      "attendance": 64,
+      "cgpa": 7.81,
+      "score": 55.23,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0398",
+      "attendance": 87,
+      "cgpa": 8.99,
+      "score": 54.25,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0399",
+      "attendance": 88,
+      "cgpa": 9.93,
+      "score": 65.15,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0400",
+      "attendance": 86,
+      "cgpa": 6.71,
+      "score": 60.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0401",
+      "attendance": 71,
+      "cgpa": 7.79,
+      "score": 48.67,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0402",
+      "attendance": 69,
+      "cgpa": 7.88,
+      "score": 53.76,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0403",
+      "attendance": 92,
+      "cgpa": 7.43,
+      "score": 52.47,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0404",
+      "attendance": 90,
+      "cgpa": 7.08,
+      "score": 61.97,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0405",
+      "attendance": 90,
+      "cgpa": 7.72,
+      "score": 54.45,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0406",
+      "attendance": 91,
+      "cgpa": 4.16,
+      "score": 51.04,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0407",
+      "attendance": 64,
+      "cgpa": 8.02,
+      "score": 56.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0408",
+      "attendance": 64,
+      "cgpa": 7.35,
+      "score": 59.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0409",
+      "attendance": 73,
+      "cgpa": 6.93,
+      "score": 48.63,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0410",
+      "attendance": 75,
+      "cgpa": 9.66,
+      "score": 61.57,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0411",
+      "attendance": 74,
+      "cgpa": 6.39,
+      "score": 55.3,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0412",
+      "attendance": 82,
+      "cgpa": 6.72,
+      "score": 62.98,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0413",
+      "attendance": 91,
+      "cgpa": 9.59,
+      "score": 64.25,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0414",
+      "attendance": 77,
+      "cgpa": 6.2,
+      "score": 58.26,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0415",
+      "attendance": 71,
+      "cgpa": 6.54,
+      "score": 58.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0416",
+      "attendance": 88,
+      "cgpa": 7.02,
+      "score": 44.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0417",
+      "attendance": 77,
+      "cgpa": 8.21,
+      "score": 68.59,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0418",
+      "attendance": 81,
+      "cgpa": 7.45,
+      "score": 60.29,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0419",
+      "attendance": 76,
+      "cgpa": 5.65,
+      "score": 60.55,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0420",
+      "attendance": 83,
+      "cgpa": 6.56,
+      "score": 51.41,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0421",
+      "attendance": 69,
+      "cgpa": 6.47,
+      "score": 55.9,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0423",
+      "attendance": 79,
+      "cgpa": 7.71,
+      "score": 54.81,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0424",
+      "attendance": 72,
+      "cgpa": 7.7,
+      "score": 52.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0425",
+      "attendance": 85,
+      "cgpa": 5.07,
+      "score": 47.43,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0426",
+      "attendance": 72,
+      "cgpa": 8.48,
+      "score": 59.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0427",
+      "attendance": 72,
+      "cgpa": 7.5,
+      "score": 47.47,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0428",
+      "attendance": 67,
+      "cgpa": 8.86,
+      "score": 61.09,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0429",
+      "attendance": 62,
+      "cgpa": 7.73,
+      "score": 58.73,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0430",
+      "attendance": 85,
+      "cgpa": 8.52,
+      "score": 45.98,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0431",
+      "attendance": 91,
+      "cgpa": 7.76,
+      "score": 54.46,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0432",
+      "attendance": 75,
+      "cgpa": 8.82,
+      "score": 59.72,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0433",
+      "attendance": 72,
+      "cgpa": 7.83,
+      "score": 57.47,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0434",
+      "attendance": 61,
+      "cgpa": 7.08,
+      "score": 48.71,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0435",
+      "attendance": 58,
+      "cgpa": 9.93,
+      "score": 64.89,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0436",
+      "attendance": 87,
+      "cgpa": 8.27,
+      "score": 63.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0437",
+      "attendance": 60,
+      "cgpa": 7.89,
+      "score": 58.83,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0438",
+      "attendance": 68,
+      "cgpa": 5.67,
+      "score": 58.79,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0439",
+      "attendance": 82,
+      "cgpa": 5.65,
+      "score": 45.55,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0440",
+      "attendance": 80,
+      "cgpa": 7.55,
+      "score": 55.03,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0441",
+      "attendance": 83,
+      "cgpa": 7.37,
+      "score": 58.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0442",
+      "attendance": 80,
+      "cgpa": 6.46,
+      "score": 66.88,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0443",
+      "attendance": 76,
+      "cgpa": 7.37,
+      "score": 55.79,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0444",
+      "attendance": 68,
+      "cgpa": 9.11,
+      "score": 54.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0445",
+      "attendance": 73,
+      "cgpa": 8.03,
+      "score": 50.26,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0446",
+      "attendance": 77,
+      "cgpa": 5.83,
+      "score": 47.21,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0447",
+      "attendance": 61,
+      "cgpa": 7.07,
+      "score": 69.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0448",
+      "attendance": 72,
+      "cgpa": 6.23,
+      "score": 54.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0449",
+      "attendance": 76,
+      "cgpa": 6.73,
+      "score": 59.89,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0450",
+      "attendance": 73,
+      "cgpa": 6.7,
+      "score": 50.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0451",
+      "attendance": 76,
+      "cgpa": 6.63,
+      "score": 59.15,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0452",
+      "attendance": 86,
+      "cgpa": 5.69,
+      "score": 53.14,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0453",
+      "attendance": 87,
+      "cgpa": 7.05,
+      "score": 52.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0454",
+      "attendance": 95,
+      "cgpa": 6.53,
+      "score": 57.52,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0455",
+      "attendance": 64,
+      "cgpa": 3.68,
+      "score": 58.65,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0456",
+      "attendance": 75,
+      "cgpa": 9.66,
+      "score": 48.31,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0457",
+      "attendance": 92,
+      "cgpa": 8.51,
+      "score": 52.96,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0458",
+      "attendance": 62,
+      "cgpa": 6.75,
+      "score": 50.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0459",
+      "attendance": 68,
+      "cgpa": 7.22,
+      "score": 57.24,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0460",
+      "attendance": 73,
+      "cgpa": 5.79,
+      "score": 54.62,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0461",
+      "attendance": 100,
+      "cgpa": 9.23,
+      "score": 54.57,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0462",
+      "attendance": 70,
+      "cgpa": 9.48,
+      "score": 58.44,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0463",
+      "attendance": 90,
+      "cgpa": 7.39,
+      "score": 48.98,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0464",
+      "attendance": 79,
+      "cgpa": 8.43,
+      "score": 49.63,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0465",
+      "attendance": 68,
+      "cgpa": 7.41,
+      "score": 58.81,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0466",
+      "attendance": 100,
+      "cgpa": 5.6,
+      "score": 63.0,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0467",
+      "attendance": 81,
+      "cgpa": 6.71,
+      "score": 53.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0468",
+      "attendance": 83,
+      "cgpa": 7.36,
+      "score": 54.04,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0469",
+      "attendance": 85,
+      "cgpa": 6.65,
+      "score": 49.5,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0470",
+      "attendance": 84,
+      "cgpa": 6.94,
+      "score": 59.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0471",
+      "attendance": 100,
+      "cgpa": 7.09,
+      "score": 61.3,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0472",
+      "attendance": 97,
+      "cgpa": 7.1,
+      "score": 56.21,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0473",
+      "attendance": 70,
+      "cgpa": 7.26,
+      "score": 47.15,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0474",
+      "attendance": 100,
+      "cgpa": 5.93,
+      "score": 50.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0475",
+      "attendance": 72,
+      "cgpa": 6.34,
+      "score": 56.06,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0476",
+      "attendance": 83,
+      "cgpa": 5.66,
+      "score": 52.41,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0477",
+      "attendance": 65,
+      "cgpa": 8.37,
+      "score": 66.74,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0478",
+      "attendance": 90,
+      "cgpa": 4.67,
+      "score": 55.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0479",
+      "attendance": 76,
+      "cgpa": 8.58,
+      "score": 64.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0480",
+      "attendance": 68,
+      "cgpa": 8.86,
+      "score": 56.83,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0481",
+      "attendance": 91,
+      "cgpa": 6.84,
+      "score": 50.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0482",
+      "attendance": 94,
+      "cgpa": 4.08,
+      "score": 42.02,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0483",
+      "attendance": 94,
+      "cgpa": 6.77,
+      "score": 58.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0484",
+      "attendance": 64,
+      "cgpa": 7.12,
+      "score": 44.03,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0485",
+      "attendance": 95,
+      "cgpa": 5.99,
+      "score": 58.93,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0486",
+      "attendance": 76,
+      "cgpa": 6.58,
+      "score": 53.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0487",
+      "attendance": 100,
+      "cgpa": 9.04,
+      "score": 58.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0488",
+      "attendance": 86,
+      "cgpa": 8.0,
+      "score": 42.26,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0489",
+      "attendance": 82,
+      "cgpa": 6.09,
+      "score": 56.62,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0490",
+      "attendance": 80,
+      "cgpa": 5.28,
+      "score": 55.02,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0491",
+      "attendance": 79,
+      "cgpa": 6.81,
+      "score": 69.81,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0492",
+      "attendance": 73,
+      "cgpa": 6.94,
+      "score": 58.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0493",
+      "attendance": 69,
+      "cgpa": 7.8,
+      "score": 50.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0494",
+      "attendance": 76,
+      "cgpa": 6.56,
+      "score": 54.88,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0495",
+      "attendance": 91,
+      "cgpa": 7.81,
+      "score": 57.23,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0496",
+      "attendance": 66,
+      "cgpa": 9.52,
+      "score": 69.14,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0497",
+      "attendance": 93,
+      "cgpa": 8.18,
+      "score": 49.71,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0498",
+      "attendance": 81,
+      "cgpa": 7.14,
+      "score": 59.75,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0499",
+      "attendance": 87,
+      "cgpa": 6.98,
+      "score": 50.55,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0500",
+      "attendance": 88,
+      "cgpa": 6.77,
+      "score": 49.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0501",
+      "attendance": 89,
+      "cgpa": 8.62,
+      "score": 68.56,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0502",
+      "attendance": 80,
+      "cgpa": 6.45,
+      "score": 61.13,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0503",
+      "attendance": 80,
+      "cgpa": 7.25,
+      "score": 46.92,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0504",
+      "attendance": 88,
+      "cgpa": 7.26,
+      "score": 51.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0505",
+      "attendance": 69,
+      "cgpa": 6.6,
+      "score": 50.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0506",
+      "attendance": 68,
+      "cgpa": 5.55,
+      "score": 46.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0507",
+      "attendance": 75,
+      "cgpa": 7.59,
+      "score": 60.67,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0508",
+      "attendance": 82,
+      "cgpa": 7.13,
+      "score": 54.26,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0509",
+      "attendance": 99,
+      "cgpa": 7.8,
+      "score": 57.63,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0510",
+      "attendance": 80,
+      "cgpa": 6.56,
+      "score": 55.46,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0511",
+      "attendance": 100,
+      "cgpa": 8.66,
+      "score": 62.94,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0512",
+      "attendance": 85,
+      "cgpa": 6.15,
+      "score": 44.03,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0513",
+      "attendance": 75,
+      "cgpa": 9.25,
+      "score": 57.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0514",
+      "attendance": 91,
+      "cgpa": 5.1,
+      "score": 45.74,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0515",
+      "attendance": 77,
+      "cgpa": 7.72,
+      "score": 59.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0516",
+      "attendance": 82,
+      "cgpa": 7.77,
+      "score": 62.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0517",
+      "attendance": 66,
+      "cgpa": 6.25,
+      "score": 66.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0518",
+      "attendance": 64,
+      "cgpa": 7.71,
+      "score": 51.23,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0519",
+      "attendance": 85,
+      "cgpa": 8.74,
+      "score": 45.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0520",
+      "attendance": 91,
+      "cgpa": 4.54,
+      "score": 53.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0521",
+      "attendance": 99,
+      "cgpa": 7.8,
+      "score": 51.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0522",
+      "attendance": 71,
+      "cgpa": 4.21,
+      "score": 50.7,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0523",
+      "attendance": 94,
+      "cgpa": 6.04,
+      "score": 54.8,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0524",
+      "attendance": 93,
+      "cgpa": 9.15,
+      "score": 58.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0525",
+      "attendance": 75,
+      "cgpa": 6.5,
+      "score": 47.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0526",
+      "attendance": 93,
+      "cgpa": 5.79,
+      "score": 50.67,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0527",
+      "attendance": 89,
+      "cgpa": 6.96,
+      "score": 54.57,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0528",
+      "attendance": 91,
+      "cgpa": 9.68,
+      "score": 55.92,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0529",
+      "attendance": 100,
+      "cgpa": 5.0,
+      "score": 55.47,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0530",
+      "attendance": 91,
+      "cgpa": 5.94,
+      "score": 44.43,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0531",
+      "attendance": 58,
+      "cgpa": 9.0,
+      "score": 72.16,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0532",
+      "attendance": 83,
+      "cgpa": 9.43,
+      "score": 46.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0533",
+      "attendance": 64,
+      "cgpa": 7.08,
+      "score": 62.23,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0534",
+      "attendance": 81,
+      "cgpa": 5.71,
+      "score": 50.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0535",
+      "attendance": 80,
+      "cgpa": 9.72,
+      "score": 61.51,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0536",
+      "attendance": 74,
+      "cgpa": 9.11,
+      "score": 58.12,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0537",
+      "attendance": 69,
+      "cgpa": 8.01,
+      "score": 51.75,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0538",
+      "attendance": 74,
+      "cgpa": 6.23,
+      "score": 56.26,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0539",
+      "attendance": 76,
+      "cgpa": 7.14,
+      "score": 60.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0540",
+      "attendance": 78,
+      "cgpa": 7.01,
+      "score": 40.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0541",
+      "attendance": 81,
+      "cgpa": 7.6,
+      "score": 49.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0542",
+      "attendance": 85,
+      "cgpa": 8.94,
+      "score": 56.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0543",
+      "attendance": 76,
+      "cgpa": 8.26,
+      "score": 61.78,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0544",
+      "attendance": 92,
+      "cgpa": 5.91,
+      "score": 62.17,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0545",
+      "attendance": 79,
+      "cgpa": 8.85,
+      "score": 55.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0546",
+      "attendance": 89,
+      "cgpa": 7.58,
+      "score": 52.97,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0547",
+      "attendance": 76,
+      "cgpa": 8.02,
+      "score": 62.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0548",
+      "attendance": 100,
+      "cgpa": 8.96,
+      "score": 49.67,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0549",
+      "attendance": 84,
+      "cgpa": 5.87,
+      "score": 50.16,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0550",
+      "attendance": 96,
+      "cgpa": 7.16,
+      "score": 61.94,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0551",
+      "attendance": 73,
+      "cgpa": 6.56,
+      "score": 62.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0552",
+      "attendance": 75,
+      "cgpa": 5.32,
+      "score": 51.66,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0553",
+      "attendance": 77,
+      "cgpa": 7.62,
+      "score": 61.45,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0554",
+      "attendance": 100,
+      "cgpa": 10.0,
+      "score": 65.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0555",
+      "attendance": 77,
+      "cgpa": 4.99,
+      "score": 49.14,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0556",
+      "attendance": 71,
+      "cgpa": 7.16,
+      "score": 55.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0557",
+      "attendance": 93,
+      "cgpa": 7.97,
+      "score": 52.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0558",
+      "attendance": 80,
+      "cgpa": 7.35,
+      "score": 48.03,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0559",
+      "attendance": 77,
+      "cgpa": 7.06,
+      "score": 54.83,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0560",
+      "attendance": 73,
+      "cgpa": 5.64,
+      "score": 55.59,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0561",
+      "attendance": 84,
+      "cgpa": 7.48,
+      "score": 50.23,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0562",
+      "attendance": 90,
+      "cgpa": 6.29,
+      "score": 57.14,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0563",
+      "attendance": 87,
+      "cgpa": 4.57,
+      "score": 51.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0564",
+      "attendance": 75,
+      "cgpa": 8.63,
+      "score": 56.57,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0565",
+      "attendance": 70,
+      "cgpa": 8.35,
+      "score": 56.29,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0566",
+      "attendance": 39,
+      "cgpa": 7.26,
+      "score": 50.67,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0567",
+      "attendance": 70,
+      "cgpa": 7.47,
+      "score": 56.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0568",
+      "attendance": 76,
+      "cgpa": 8.49,
+      "score": 54.04,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0569",
+      "attendance": 79,
+      "cgpa": 7.47,
+      "score": 51.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0570",
+      "attendance": 77,
+      "cgpa": 8.28,
+      "score": 57.6,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0571",
+      "attendance": 100,
+      "cgpa": 6.84,
+      "score": 59.59,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0572",
+      "attendance": 84,
+      "cgpa": 8.77,
+      "score": 53.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0573",
+      "attendance": 67,
+      "cgpa": 7.58,
+      "score": 60.18,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0574",
+      "attendance": 86,
+      "cgpa": 7.43,
+      "score": 60.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0575",
+      "attendance": 83,
+      "cgpa": 5.68,
+      "score": 58.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0576",
+      "attendance": 69,
+      "cgpa": 7.54,
+      "score": 50.06,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0577",
+      "attendance": 82,
+      "cgpa": 6.2,
+      "score": 51.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0578",
+      "attendance": 85,
+      "cgpa": 6.43,
+      "score": 60.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0579",
+      "attendance": 90,
+      "cgpa": 6.22,
+      "score": 56.51,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0580",
+      "attendance": 62,
+      "cgpa": 5.92,
+      "score": 71.93,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0581",
+      "attendance": 86,
+      "cgpa": 9.75,
+      "score": 67.24,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0582",
+      "attendance": 94,
+      "cgpa": 8.8,
+      "score": 59.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0583",
+      "attendance": 98,
+      "cgpa": 9.5,
+      "score": 62.05,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0584",
+      "attendance": 67,
+      "cgpa": 5.73,
+      "score": 60.21,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0585",
+      "attendance": 78,
+      "cgpa": 7.29,
+      "score": 53.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0586",
+      "attendance": 79,
+      "cgpa": 5.65,
+      "score": 54.45,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0587",
+      "attendance": 86,
+      "cgpa": 6.37,
+      "score": 51.43,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0588",
+      "attendance": 78,
+      "cgpa": 6.1,
+      "score": 47.74,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0589",
+      "attendance": 72,
+      "cgpa": 8.69,
+      "score": 57.98,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0590",
+      "attendance": 82,
+      "cgpa": 6.72,
+      "score": 44.72,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0591",
+      "attendance": 76,
+      "cgpa": 8.48,
+      "score": 66.07,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0592",
+      "attendance": 85,
+      "cgpa": 7.92,
+      "score": 51.72,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0593",
+      "attendance": 71,
+      "cgpa": 9.96,
+      "score": 67.83,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0594",
+      "attendance": 69,
+      "cgpa": 5.42,
+      "score": 50.66,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0595",
+      "attendance": 93,
+      "cgpa": 8.71,
+      "score": 68.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0596",
+      "attendance": 100,
+      "cgpa": 8.58,
+      "score": 58.81,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0597",
+      "attendance": 98,
+      "cgpa": 6.03,
+      "score": 58.47,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0598",
+      "attendance": 79,
+      "cgpa": 8.41,
+      "score": 56.33,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0599",
+      "attendance": 90,
+      "cgpa": 7.6,
+      "score": 49.26,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0600",
+      "attendance": 73,
+      "cgpa": 6.93,
+      "score": 54.52,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0601",
+      "attendance": 85,
+      "cgpa": 6.21,
+      "score": 50.75,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0602",
+      "attendance": 74,
+      "cgpa": 6.34,
+      "score": 60.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0603",
+      "attendance": 92,
+      "cgpa": 9.66,
+      "score": 57.73,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0604",
+      "attendance": 91,
+      "cgpa": 7.2,
+      "score": 51.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0605",
+      "attendance": 100,
+      "cgpa": 8.14,
+      "score": 54.17,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0606",
+      "attendance": 77,
+      "cgpa": 6.25,
+      "score": 68.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0607",
+      "attendance": 95,
+      "cgpa": 6.26,
+      "score": 53.78,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0608",
+      "attendance": 85,
+      "cgpa": 8.5,
+      "score": 56.16,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0609",
+      "attendance": 80,
+      "cgpa": 5.58,
+      "score": 57.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0610",
+      "attendance": 83,
+      "cgpa": 6.7,
+      "score": 58.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0611",
+      "attendance": 96,
+      "cgpa": 7.24,
+      "score": 68.91,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0612",
+      "attendance": 78,
+      "cgpa": 7.33,
+      "score": 56.47,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0613",
+      "attendance": 79,
+      "cgpa": 6.99,
+      "score": 60.35,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0614",
+      "attendance": 59,
+      "cgpa": 7.67,
+      "score": 50.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0616",
+      "attendance": 82,
+      "cgpa": 8.08,
+      "score": 67.28,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0617",
+      "attendance": 72,
+      "cgpa": 6.02,
+      "score": 58.93,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0618",
+      "attendance": 69,
+      "cgpa": 6.86,
+      "score": 61.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0619",
+      "attendance": 61,
+      "cgpa": 8.63,
+      "score": 48.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0620",
+      "attendance": 74,
+      "cgpa": 8.27,
+      "score": 67.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0621",
+      "attendance": 94,
+      "cgpa": 5.55,
+      "score": 54.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0622",
+      "attendance": 65,
+      "cgpa": 7.62,
+      "score": 56.51,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0623",
+      "attendance": 87,
+      "cgpa": 4.83,
+      "score": 54.73,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0624",
+      "attendance": 88,
+      "cgpa": 7.26,
+      "score": 61.2,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0626",
+      "attendance": 90,
+      "cgpa": 6.06,
+      "score": 50.46,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0627",
+      "attendance": 89,
+      "cgpa": 6.2,
+      "score": 50.0,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0628",
+      "attendance": 83,
+      "cgpa": 8.12,
+      "score": 68.35,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0629",
+      "attendance": 80,
+      "cgpa": 5.35,
+      "score": 47.13,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0630",
+      "attendance": 88,
+      "cgpa": 6.44,
+      "score": 53.8,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0631",
+      "attendance": 92,
+      "cgpa": 7.92,
+      "score": 52.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0632",
+      "attendance": 81,
+      "cgpa": 6.44,
+      "score": 58.43,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0633",
+      "attendance": 92,
+      "cgpa": 6.92,
+      "score": 53.93,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0634",
+      "attendance": 100,
+      "cgpa": 8.09,
+      "score": 58.41,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0635",
+      "attendance": 80,
+      "cgpa": 7.71,
+      "score": 57.91,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0636",
+      "attendance": 80,
+      "cgpa": 7.52,
+      "score": 54.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0637",
+      "attendance": 79,
+      "cgpa": 6.79,
+      "score": 56.25,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0638",
+      "attendance": 81,
+      "cgpa": 7.64,
+      "score": 59.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0639",
+      "attendance": 92,
+      "cgpa": 7.05,
+      "score": 48.45,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0640",
+      "attendance": 80,
+      "cgpa": 7.75,
+      "score": 53.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0641",
+      "attendance": 81,
+      "cgpa": 6.6,
+      "score": 56.74,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0642",
+      "attendance": 77,
+      "cgpa": 6.98,
+      "score": 55.18,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0643",
+      "attendance": 84,
+      "cgpa": 6.01,
+      "score": 49.17,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0644",
+      "attendance": 74,
+      "cgpa": 7.16,
+      "score": 50.88,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0645",
+      "attendance": 67,
+      "cgpa": 6.23,
+      "score": 44.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0646",
+      "attendance": 84,
+      "cgpa": 5.86,
+      "score": 57.73,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0647",
+      "attendance": 99,
+      "cgpa": 7.51,
+      "score": 41.59,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0648",
+      "attendance": 77,
+      "cgpa": 7.46,
+      "score": 53.04,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0649",
+      "attendance": 69,
+      "cgpa": 8.14,
+      "score": 56.33,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0650",
+      "attendance": 99,
+      "cgpa": 6.68,
+      "score": 53.18,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0651",
+      "attendance": 80,
+      "cgpa": 7.69,
+      "score": 61.93,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0652",
+      "attendance": 89,
+      "cgpa": 7.86,
+      "score": 58.09,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0653",
+      "attendance": 72,
+      "cgpa": 7.73,
+      "score": 54.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0654",
+      "attendance": 80,
+      "cgpa": 6.21,
+      "score": 46.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0655",
+      "attendance": 94,
+      "cgpa": 7.38,
+      "score": 55.39,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0656",
+      "attendance": 81,
+      "cgpa": 7.64,
+      "score": 57.43,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0657",
+      "attendance": 81,
+      "cgpa": 7.21,
+      "score": 52.07,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0658",
+      "attendance": 65,
+      "cgpa": 4.7,
+      "score": 50.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0659",
+      "attendance": 87,
+      "cgpa": 7.39,
+      "score": 57.56,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0660",
+      "attendance": 72,
+      "cgpa": 9.86,
+      "score": 62.52,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0661",
+      "attendance": 91,
+      "cgpa": 6.77,
+      "score": 64.53,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0662",
+      "attendance": 82,
+      "cgpa": 6.33,
+      "score": 51.1,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0663",
+      "attendance": 82,
+      "cgpa": 7.65,
+      "score": 55.92,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0664",
+      "attendance": 87,
+      "cgpa": 7.57,
+      "score": 51.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0665",
+      "attendance": 83,
+      "cgpa": 8.63,
+      "score": 69.57,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0666",
+      "attendance": 97,
+      "cgpa": 5.69,
+      "score": 48.93,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0667",
+      "attendance": 95,
+      "cgpa": 8.08,
+      "score": 61.28,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0668",
+      "attendance": 67,
+      "cgpa": 7.91,
+      "score": 56.07,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0669",
+      "attendance": 78,
+      "cgpa": 7.03,
+      "score": 49.78,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0670",
+      "attendance": 88,
+      "cgpa": 7.61,
+      "score": 54.12,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0671",
+      "attendance": 70,
+      "cgpa": 8.44,
+      "score": 62.91,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0672",
+      "attendance": 64,
+      "cgpa": 8.25,
+      "score": 48.39,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0673",
+      "attendance": 72,
+      "cgpa": 5.83,
+      "score": 44.31,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0674",
+      "attendance": 78,
+      "cgpa": 8.18,
+      "score": 50.92,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0675",
+      "attendance": 39,
+      "cgpa": 7.12,
+      "score": 57.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0676",
+      "attendance": 68,
+      "cgpa": 7.29,
+      "score": 47.3,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0677",
+      "attendance": 62,
+      "cgpa": 7.29,
+      "score": 57.98,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0678",
+      "attendance": 91,
+      "cgpa": 7.02,
+      "score": 66.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0679",
+      "attendance": 89,
+      "cgpa": 8.63,
+      "score": 60.42,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0680",
+      "attendance": 82,
+      "cgpa": 7.1,
+      "score": 55.89,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0681",
+      "attendance": 81,
+      "cgpa": 5.86,
+      "score": 55.04,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0682",
+      "attendance": 85,
+      "cgpa": 6.73,
+      "score": 50.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0683",
+      "attendance": 70,
+      "cgpa": 7.41,
+      "score": 47.12,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0684",
+      "attendance": 92,
+      "cgpa": 8.68,
+      "score": 61.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0685",
+      "attendance": 80,
+      "cgpa": 7.92,
+      "score": 56.61,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0686",
+      "attendance": 89,
+      "cgpa": 6.18,
+      "score": 56.65,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0687",
+      "attendance": 88,
+      "cgpa": 10.0,
+      "score": 62.0,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0688",
+      "attendance": 85,
+      "cgpa": 7.52,
+      "score": 47.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0689",
+      "attendance": 83,
+      "cgpa": 8.73,
+      "score": 64.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0690",
+      "attendance": 82,
+      "cgpa": 7.02,
+      "score": 52.14,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0691",
+      "attendance": 79,
+      "cgpa": 7.84,
+      "score": 57.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0692",
+      "attendance": 84,
+      "cgpa": 8.21,
+      "score": 59.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0693",
+      "attendance": 82,
+      "cgpa": 8.66,
+      "score": 56.25,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0694",
+      "attendance": 75,
+      "cgpa": 8.47,
+      "score": 59.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0695",
+      "attendance": 86,
+      "cgpa": 8.25,
+      "score": 54.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0696",
+      "attendance": 82,
+      "cgpa": 6.82,
+      "score": 60.29,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0697",
+      "attendance": 92,
+      "cgpa": 6.51,
+      "score": 50.12,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0698",
+      "attendance": 61,
+      "cgpa": 7.6,
+      "score": 49.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0699",
+      "attendance": 80,
+      "cgpa": 8.32,
+      "score": 67.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0700",
+      "attendance": 72,
+      "cgpa": 6.93,
+      "score": 57.42,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0701",
+      "attendance": 74,
+      "cgpa": 8.48,
+      "score": 52.28,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0702",
+      "attendance": 85,
+      "cgpa": 8.94,
+      "score": 67.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0703",
+      "attendance": 65,
+      "cgpa": 6.1,
+      "score": 56.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0704",
+      "attendance": 81,
+      "cgpa": 6.2,
+      "score": 50.89,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0705",
+      "attendance": 80,
+      "cgpa": 7.03,
+      "score": 59.63,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0706",
+      "attendance": 69,
+      "cgpa": 7.57,
+      "score": 59.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0707",
+      "attendance": 81,
+      "cgpa": 6.57,
+      "score": 49.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0708",
+      "attendance": 72,
+      "cgpa": 8.82,
+      "score": 62.35,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0709",
+      "attendance": 100,
+      "cgpa": 7.71,
+      "score": 51.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0710",
+      "attendance": 92,
+      "cgpa": 7.25,
+      "score": 64.55,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0711",
+      "attendance": 80,
+      "cgpa": 5.48,
+      "score": 59.92,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0712",
+      "attendance": 75,
+      "cgpa": 5.62,
+      "score": 57.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0713",
+      "attendance": 85,
+      "cgpa": 7.54,
+      "score": 45.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0714",
+      "attendance": 87,
+      "cgpa": 4.64,
+      "score": 55.12,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0715",
+      "attendance": 82,
+      "cgpa": 8.42,
+      "score": 54.56,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0716",
+      "attendance": 69,
+      "cgpa": 7.01,
+      "score": 60.65,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0717",
+      "attendance": 77,
+      "cgpa": 10.0,
+      "score": 59.53,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0718",
+      "attendance": 80,
+      "cgpa": 9.97,
+      "score": 59.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0719",
+      "attendance": 82,
+      "cgpa": 6.98,
+      "score": 62.71,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0720",
+      "attendance": 83,
+      "cgpa": 7.07,
+      "score": 49.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0721",
+      "attendance": 87,
+      "cgpa": 8.39,
+      "score": 62.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0722",
+      "attendance": 93,
+      "cgpa": 9.24,
+      "score": 52.27,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0723",
+      "attendance": 90,
+      "cgpa": 5.23,
+      "score": 42.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0724",
+      "attendance": 85,
+      "cgpa": 5.06,
+      "score": 60.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0725",
+      "attendance": 67,
+      "cgpa": 6.45,
+      "score": 61.71,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0726",
+      "attendance": 91,
+      "cgpa": 7.9,
+      "score": 56.0,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0727",
+      "attendance": 88,
+      "cgpa": 7.8,
+      "score": 60.16,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0729",
+      "attendance": 80,
+      "cgpa": 5.76,
+      "score": 48.67,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0730",
+      "attendance": 80,
+      "cgpa": 4.42,
+      "score": 49.24,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0731",
+      "attendance": 75,
+      "cgpa": 8.23,
+      "score": 64.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0732",
+      "attendance": 62,
+      "cgpa": 6.21,
+      "score": 55.75,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0733",
+      "attendance": 68,
+      "cgpa": 4.78,
+      "score": 56.81,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0734",
+      "attendance": 70,
+      "cgpa": 7.37,
+      "score": 51.48,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0735",
+      "attendance": 60,
+      "cgpa": 8.15,
+      "score": 67.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0736",
+      "attendance": 68,
+      "cgpa": 7.05,
+      "score": 50.61,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0737",
+      "attendance": 91,
+      "cgpa": 6.65,
+      "score": 47.92,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0738",
+      "attendance": 84,
+      "cgpa": 7.01,
+      "score": 54.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0739",
+      "attendance": 70,
+      "cgpa": 6.76,
+      "score": 59.31,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0740",
+      "attendance": 73,
+      "cgpa": 5.58,
+      "score": 53.23,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0741",
+      "attendance": 92,
+      "cgpa": 6.34,
+      "score": 49.17,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0742",
+      "attendance": 92,
+      "cgpa": 7.83,
+      "score": 47.78,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0743",
+      "attendance": 80,
+      "cgpa": 7.59,
+      "score": 59.88,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0744",
+      "attendance": 91,
+      "cgpa": 7.4,
+      "score": 54.0,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0745",
+      "attendance": 72,
+      "cgpa": 6.01,
+      "score": 49.7,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0746",
+      "attendance": 82,
+      "cgpa": 6.98,
+      "score": 45.39,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0747",
+      "attendance": 65,
+      "cgpa": 4.59,
+      "score": 51.83,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0748",
+      "attendance": 76,
+      "cgpa": 7.41,
+      "score": 50.33,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0749",
+      "attendance": 80,
+      "cgpa": 8.91,
+      "score": 54.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0750",
+      "attendance": 63,
+      "cgpa": 5.43,
+      "score": 50.1,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0751",
+      "attendance": 85,
+      "cgpa": 6.5,
+      "score": 49.53,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0752",
+      "attendance": 87,
+      "cgpa": 7.59,
+      "score": 48.04,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0753",
+      "attendance": 90,
+      "cgpa": 8.7,
+      "score": 61.16,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0754",
+      "attendance": 100,
+      "cgpa": 6.66,
+      "score": 54.62,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0755",
+      "attendance": 84,
+      "cgpa": 6.37,
+      "score": 52.43,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0756",
+      "attendance": 79,
+      "cgpa": 4.84,
+      "score": 56.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0757",
+      "attendance": 63,
+      "cgpa": 7.32,
+      "score": 62.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0758",
+      "attendance": 83,
+      "cgpa": 9.65,
+      "score": 63.5,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0759",
+      "attendance": 85,
+      "cgpa": 7.53,
+      "score": 57.63,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0760",
+      "attendance": 66,
+      "cgpa": 7.17,
+      "score": 53.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0761",
+      "attendance": 77,
+      "cgpa": 7.59,
+      "score": 61.41,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0762",
+      "attendance": 80,
+      "cgpa": 7.19,
+      "score": 53.51,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0763",
+      "attendance": 85,
+      "cgpa": 6.22,
+      "score": 63.19,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0764",
+      "attendance": 88,
+      "cgpa": 8.19,
+      "score": 47.72,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0765",
+      "attendance": 74,
+      "cgpa": 7.47,
+      "score": 59.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0766",
+      "attendance": 82,
+      "cgpa": 7.22,
+      "score": 61.24,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0767",
+      "attendance": 85,
+      "cgpa": 6.03,
+      "score": 50.1,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0768",
+      "attendance": 78,
+      "cgpa": 8.76,
+      "score": 53.67,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0769",
+      "attendance": 75,
+      "cgpa": 8.0,
+      "score": 51.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0770",
+      "attendance": 87,
+      "cgpa": 6.54,
+      "score": 66.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0771",
+      "attendance": 78,
+      "cgpa": 8.4,
+      "score": 62.26,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0772",
+      "attendance": 68,
+      "cgpa": 6.6,
+      "score": 57.79,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0773",
+      "attendance": 93,
+      "cgpa": 6.26,
+      "score": 54.94,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0774",
+      "attendance": 69,
+      "cgpa": 6.29,
+      "score": 52.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0775",
+      "attendance": 79,
+      "cgpa": 5.07,
+      "score": 55.06,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0776",
+      "attendance": 83,
+      "cgpa": 7.77,
+      "score": 54.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0777",
+      "attendance": 84,
+      "cgpa": 5.0,
+      "score": 51.21,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0778",
+      "attendance": 81,
+      "cgpa": 5.73,
+      "score": 49.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0779",
+      "attendance": 50,
+      "cgpa": 4.71,
+      "score": 50.65,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0780",
+      "attendance": 72,
+      "cgpa": 7.1,
+      "score": 54.42,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0781",
+      "attendance": 82,
+      "cgpa": 7.02,
+      "score": 52.19,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0782",
+      "attendance": 78,
+      "cgpa": 6.81,
+      "score": 49.81,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0783",
+      "attendance": 85,
+      "cgpa": 5.95,
+      "score": 52.76,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0784",
+      "attendance": 90,
+      "cgpa": 5.79,
+      "score": 55.46,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0785",
+      "attendance": 85,
+      "cgpa": 7.76,
+      "score": 68.41,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0786",
+      "attendance": 72,
+      "cgpa": 6.54,
+      "score": 54.96,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0787",
+      "attendance": 74,
+      "cgpa": 7.58,
+      "score": 62.6,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0788",
+      "attendance": 96,
+      "cgpa": 6.14,
+      "score": 49.43,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0789",
+      "attendance": 78,
+      "cgpa": 7.42,
+      "score": 53.08,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0790",
+      "attendance": 79,
+      "cgpa": 8.76,
+      "score": 53.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0791",
+      "attendance": 85,
+      "cgpa": 7.9,
+      "score": 50.37,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0792",
+      "attendance": 92,
+      "cgpa": 6.71,
+      "score": 47.28,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0793",
+      "attendance": 70,
+      "cgpa": 7.51,
+      "score": 58.96,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0794",
+      "attendance": 75,
+      "cgpa": 6.91,
+      "score": 51.12,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0795",
+      "attendance": 63,
+      "cgpa": 7.21,
+      "score": 50.07,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0796",
+      "attendance": 77,
+      "cgpa": 6.81,
+      "score": 50.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0797",
+      "attendance": 85,
+      "cgpa": 7.0,
+      "score": 58.37,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0798",
+      "attendance": 76,
+      "cgpa": 7.45,
+      "score": 59.45,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0799",
+      "attendance": 97,
+      "cgpa": 6.01,
+      "score": 52.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0800",
+      "attendance": 81,
+      "cgpa": 5.98,
+      "score": 52.02,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0801",
+      "attendance": 78,
+      "cgpa": 5.53,
+      "score": 65.31,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0802",
+      "attendance": 76,
+      "cgpa": 5.28,
+      "score": 60.6,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0803",
+      "attendance": 66,
+      "cgpa": 5.74,
+      "score": 50.43,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0804",
+      "attendance": 79,
+      "cgpa": 7.39,
+      "score": 50.19,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0805",
+      "attendance": 83,
+      "cgpa": 6.13,
+      "score": 46.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0806",
+      "attendance": 78,
+      "cgpa": 7.82,
+      "score": 47.4,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0807",
+      "attendance": 82,
+      "cgpa": 7.24,
+      "score": 49.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0808",
+      "attendance": 73,
+      "cgpa": 4.84,
+      "score": 39.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0809",
+      "attendance": 67,
+      "cgpa": 7.99,
+      "score": 62.19,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0810",
+      "attendance": 78,
+      "cgpa": 8.17,
+      "score": 63.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0811",
+      "attendance": 82,
+      "cgpa": 6.01,
+      "score": 49.7,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0812",
+      "attendance": 78,
+      "cgpa": 7.7,
+      "score": 54.47,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0813",
+      "attendance": 82,
+      "cgpa": 6.17,
+      "score": 59.32,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0814",
+      "attendance": 87,
+      "cgpa": 7.32,
+      "score": 57.66,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0815",
+      "attendance": 87,
+      "cgpa": 5.68,
+      "score": 59.07,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0816",
+      "attendance": 88,
+      "cgpa": 5.05,
+      "score": 44.76,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0817",
+      "attendance": 90,
+      "cgpa": 6.74,
+      "score": 52.75,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0818",
+      "attendance": 84,
+      "cgpa": 7.05,
+      "score": 60.29,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0819",
+      "attendance": 83,
+      "cgpa": 6.72,
+      "score": 47.66,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0820",
+      "attendance": 99,
+      "cgpa": 5.78,
+      "score": 51.97,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0821",
+      "attendance": 87,
+      "cgpa": 6.72,
+      "score": 47.61,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0822",
+      "attendance": 71,
+      "cgpa": 7.52,
+      "score": 59.66,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0823",
+      "attendance": 61,
+      "cgpa": 7.15,
+      "score": 62.55,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0824",
+      "attendance": 77,
+      "cgpa": 7.42,
+      "score": 46.29,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0825",
+      "attendance": 86,
+      "cgpa": 6.4,
+      "score": 48.26,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0826",
+      "attendance": 89,
+      "cgpa": 8.61,
+      "score": 68.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0827",
+      "attendance": 67,
+      "cgpa": 5.79,
+      "score": 58.41,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0828",
+      "attendance": 87,
+      "cgpa": 7.79,
+      "score": 62.98,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0829",
+      "attendance": 91,
+      "cgpa": 8.62,
+      "score": 52.72,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0830",
+      "attendance": 86,
+      "cgpa": 7.78,
+      "score": 65.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0831",
+      "attendance": 84,
+      "cgpa": 6.96,
+      "score": 57.62,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0832",
+      "attendance": 78,
+      "cgpa": 6.57,
+      "score": 45.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0833",
+      "attendance": 75,
+      "cgpa": 8.44,
+      "score": 58.8,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0834",
+      "attendance": 87,
+      "cgpa": 5.49,
+      "score": 48.25,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0835",
+      "attendance": 85,
+      "cgpa": 6.04,
+      "score": 49.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0836",
+      "attendance": 76,
+      "cgpa": 6.72,
+      "score": 58.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0837",
+      "attendance": 100,
+      "cgpa": 8.69,
+      "score": 64.09,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0838",
+      "attendance": 64,
+      "cgpa": 7.66,
+      "score": 48.46,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0839",
+      "attendance": 77,
+      "cgpa": 6.04,
+      "score": 52.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0840",
+      "attendance": 72,
+      "cgpa": 6.83,
+      "score": 59.15,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0841",
+      "attendance": 83,
+      "cgpa": 6.46,
+      "score": 57.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0842",
+      "attendance": 60,
+      "cgpa": 6.35,
+      "score": 53.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0843",
+      "attendance": 92,
+      "cgpa": 8.37,
+      "score": 44.95,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0844",
+      "attendance": 90,
+      "cgpa": 5.55,
+      "score": 55.45,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0845",
+      "attendance": 82,
+      "cgpa": 9.13,
+      "score": 54.78,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0846",
+      "attendance": 76,
+      "cgpa": 8.19,
+      "score": 52.72,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0847",
+      "attendance": 87,
+      "cgpa": 8.51,
+      "score": 57.81,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0848",
+      "attendance": 83,
+      "cgpa": 6.64,
+      "score": 54.17,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0849",
+      "attendance": 89,
+      "cgpa": 7.02,
+      "score": 56.98,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0850",
+      "attendance": 78,
+      "cgpa": 5.48,
+      "score": 41.02,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0851",
+      "attendance": 78,
+      "cgpa": 6.57,
+      "score": 53.43,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0852",
+      "attendance": 90,
+      "cgpa": 7.79,
+      "score": 57.09,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0853",
+      "attendance": 86,
+      "cgpa": 8.76,
+      "score": 52.2,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0854",
+      "attendance": 78,
+      "cgpa": 5.87,
+      "score": 51.74,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0855",
+      "attendance": 83,
+      "cgpa": 6.76,
+      "score": 55.73,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0856",
+      "attendance": 81,
+      "cgpa": 7.02,
+      "score": 54.19,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0857",
+      "attendance": 84,
+      "cgpa": 5.53,
+      "score": 46.73,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0858",
+      "attendance": 92,
+      "cgpa": 7.91,
+      "score": 52.33,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0859",
+      "attendance": 76,
+      "cgpa": 6.33,
+      "score": 55.05,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0860",
+      "attendance": 73,
+      "cgpa": 6.97,
+      "score": 63.53,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0861",
+      "attendance": 82,
+      "cgpa": 6.66,
+      "score": 51.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0862",
+      "attendance": 74,
+      "cgpa": 6.25,
+      "score": 51.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0863",
+      "attendance": 70,
+      "cgpa": 7.19,
+      "score": 57.83,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0864",
+      "attendance": 89,
+      "cgpa": 6.94,
+      "score": 61.43,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0865",
+      "attendance": 77,
+      "cgpa": 6.75,
+      "score": 56.29,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0866",
+      "attendance": 61,
+      "cgpa": 6.33,
+      "score": 44.42,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0867",
+      "attendance": 88,
+      "cgpa": 7.58,
+      "score": 58.02,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0868",
+      "attendance": 75,
+      "cgpa": 9.18,
+      "score": 63.55,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0869",
+      "attendance": 85,
+      "cgpa": 7.37,
+      "score": 54.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0870",
+      "attendance": 90,
+      "cgpa": 8.4,
+      "score": 60.16,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0871",
+      "attendance": 81,
+      "cgpa": 5.53,
+      "score": 54.78,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0872",
+      "attendance": 59,
+      "cgpa": 7.39,
+      "score": 61.93,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0873",
+      "attendance": 60,
+      "cgpa": 5.88,
+      "score": 48.28,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0874",
+      "attendance": 73,
+      "cgpa": 5.43,
+      "score": 48.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0875",
+      "attendance": 79,
+      "cgpa": 6.31,
+      "score": 61.96,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0876",
+      "attendance": 92,
+      "cgpa": 8.63,
+      "score": 59.52,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0877",
+      "attendance": 82,
+      "cgpa": 8.34,
+      "score": 53.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0878",
+      "attendance": 100,
+      "cgpa": 7.49,
+      "score": 50.35,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0879",
+      "attendance": 65,
+      "cgpa": 5.36,
+      "score": 44.73,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0880",
+      "attendance": 81,
+      "cgpa": 6.96,
+      "score": 57.41,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0881",
+      "attendance": 75,
+      "cgpa": 7.56,
+      "score": 56.88,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0882",
+      "attendance": 82,
+      "cgpa": 7.41,
+      "score": 59.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0883",
+      "attendance": 97,
+      "cgpa": 4.99,
+      "score": 44.83,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0884",
+      "attendance": 98,
+      "cgpa": 6.13,
+      "score": 59.57,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0885",
+      "attendance": 80,
+      "cgpa": 7.12,
+      "score": 48.24,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0886",
+      "attendance": 88,
+      "cgpa": 7.84,
+      "score": 62.48,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0887",
+      "attendance": 82,
+      "cgpa": 4.56,
+      "score": 56.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0888",
+      "attendance": 69,
+      "cgpa": 7.01,
+      "score": 54.75,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0889",
+      "attendance": 80,
+      "cgpa": 7.37,
+      "score": 51.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0890",
+      "attendance": 74,
+      "cgpa": 8.22,
+      "score": 66.66,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0891",
+      "attendance": 79,
+      "cgpa": 8.03,
+      "score": 58.42,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0892",
+      "attendance": 71,
+      "cgpa": 7.9,
+      "score": 52.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0893",
+      "attendance": 81,
+      "cgpa": 6.24,
+      "score": 52.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0894",
+      "attendance": 83,
+      "cgpa": 4.91,
+      "score": 61.33,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0896",
+      "attendance": 83,
+      "cgpa": 8.4,
+      "score": 61.21,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0897",
+      "attendance": 96,
+      "cgpa": 8.87,
+      "score": 46.27,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0898",
+      "attendance": 100,
+      "cgpa": 8.05,
+      "score": 68.82,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0899",
+      "attendance": 75,
+      "cgpa": 7.72,
+      "score": 53.29,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0900",
+      "attendance": 89,
+      "cgpa": 7.66,
+      "score": 51.15,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0901",
+      "attendance": 100,
+      "cgpa": 6.53,
+      "score": 59.84,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0902",
+      "attendance": 89,
+      "cgpa": 7.04,
+      "score": 50.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0903",
+      "attendance": 87,
+      "cgpa": 9.2,
+      "score": 57.89,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0904",
+      "attendance": 61,
+      "cgpa": 6.07,
+      "score": 48.9,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0905",
+      "attendance": 74,
+      "cgpa": 9.14,
+      "score": 59.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0906",
+      "attendance": 75,
+      "cgpa": 6.81,
+      "score": 49.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0907",
+      "attendance": 93,
+      "cgpa": 8.79,
+      "score": 45.14,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0908",
+      "attendance": 72,
+      "cgpa": 5.51,
+      "score": 49.02,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0909",
+      "attendance": 79,
+      "cgpa": 7.9,
+      "score": 58.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0910",
+      "attendance": 88,
+      "cgpa": 6.32,
+      "score": 63.51,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0911",
+      "attendance": 72,
+      "cgpa": 5.5,
+      "score": 62.47,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0912",
+      "attendance": 82,
+      "cgpa": 7.46,
+      "score": 64.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0913",
+      "attendance": 81,
+      "cgpa": 8.41,
+      "score": 58.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0914",
+      "attendance": 88,
+      "cgpa": 6.19,
+      "score": 58.77,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0915",
+      "attendance": 86,
+      "cgpa": 5.4,
+      "score": 47.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0916",
+      "attendance": 86,
+      "cgpa": 7.09,
+      "score": 69.04,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0917",
+      "attendance": 82,
+      "cgpa": 7.1,
+      "score": 50.68,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0918",
+      "attendance": 63,
+      "cgpa": 7.86,
+      "score": 59.88,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0919",
+      "attendance": 81,
+      "cgpa": 8.34,
+      "score": 55.96,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0920",
+      "attendance": 80,
+      "cgpa": 7.13,
+      "score": 54.73,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0921",
+      "attendance": 87,
+      "cgpa": 9.43,
+      "score": 60.57,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0922",
+      "attendance": 75,
+      "cgpa": 7.47,
+      "score": 47.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0923",
+      "attendance": 80,
+      "cgpa": 6.78,
+      "score": 45.39,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0924",
+      "attendance": 80,
+      "cgpa": 5.27,
+      "score": 53.53,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0925",
+      "attendance": 72,
+      "cgpa": 6.88,
+      "score": 57.71,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0926",
+      "attendance": 68,
+      "cgpa": 6.8,
+      "score": 46.42,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0927",
+      "attendance": 83,
+      "cgpa": 8.35,
+      "score": 58.71,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0928",
+      "attendance": 90,
+      "cgpa": 7.75,
+      "score": 52.45,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0929",
+      "attendance": 73,
+      "cgpa": 5.78,
+      "score": 68.39,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0930",
+      "attendance": 77,
+      "cgpa": 7.41,
+      "score": 69.17,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0931",
+      "attendance": 88,
+      "cgpa": 8.01,
+      "score": 51.75,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0932",
+      "attendance": 89,
+      "cgpa": 9.03,
+      "score": 56.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0933",
+      "attendance": 82,
+      "cgpa": 8.27,
+      "score": 56.06,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0934",
+      "attendance": 84,
+      "cgpa": 8.11,
+      "score": 43.81,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0935",
+      "attendance": 85,
+      "cgpa": 7.27,
+      "score": 63.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0936",
+      "attendance": 87,
+      "cgpa": 7.67,
+      "score": 59.64,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0937",
+      "attendance": 69,
+      "cgpa": 8.7,
+      "score": 49.21,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0938",
+      "attendance": 99,
+      "cgpa": 5.6,
+      "score": 53.37,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0939",
+      "attendance": 82,
+      "cgpa": 6.78,
+      "score": 52.81,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0940",
+      "attendance": 87,
+      "cgpa": 6.27,
+      "score": 60.16,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0941",
+      "attendance": 72,
+      "cgpa": 7.65,
+      "score": 54.5,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0942",
+      "attendance": 78,
+      "cgpa": 8.68,
+      "score": 64.86,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0943",
+      "attendance": 83,
+      "cgpa": 6.48,
+      "score": 53.02,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0944",
+      "attendance": 61,
+      "cgpa": 4.33,
+      "score": 55.31,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0945",
+      "attendance": 70,
+      "cgpa": 6.71,
+      "score": 70.49,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0946",
+      "attendance": 72,
+      "cgpa": 8.3,
+      "score": 54.21,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0947",
+      "attendance": 67,
+      "cgpa": 7.85,
+      "score": 63.45,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0948",
+      "attendance": 81,
+      "cgpa": 7.71,
+      "score": 47.07,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0949",
+      "attendance": 79,
+      "cgpa": 6.86,
+      "score": 49.2,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0950",
+      "attendance": 94,
+      "cgpa": 5.67,
+      "score": 54.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0951",
+      "attendance": 68,
+      "cgpa": 7.82,
+      "score": 62.56,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0952",
+      "attendance": 82,
+      "cgpa": 6.2,
+      "score": 51.16,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0953",
+      "attendance": 71,
+      "cgpa": 9.82,
+      "score": 60.4,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0954",
+      "attendance": 62,
+      "cgpa": 7.88,
+      "score": 60.07,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0955",
+      "attendance": 85,
+      "cgpa": 6.5,
+      "score": 57.0,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0956",
+      "attendance": 86,
+      "cgpa": 6.47,
+      "score": 58.27,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0957",
+      "attendance": 85,
+      "cgpa": 7.09,
+      "score": 46.41,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0958",
+      "attendance": 66,
+      "cgpa": 6.91,
+      "score": 59.65,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0959",
+      "attendance": 80,
+      "cgpa": 8.54,
+      "score": 63.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0960",
+      "attendance": 85,
+      "cgpa": 7.42,
+      "score": 50.87,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0961",
+      "attendance": 89,
+      "cgpa": 6.32,
+      "score": 47.14,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0962",
+      "attendance": 86,
+      "cgpa": 9.47,
+      "score": 65.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0963",
+      "attendance": 89,
+      "cgpa": 7.26,
+      "score": 51.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0964",
+      "attendance": 90,
+      "cgpa": 8.12,
+      "score": 56.4,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0965",
+      "attendance": 81,
+      "cgpa": 6.47,
+      "score": 52.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0966",
+      "attendance": 84,
+      "cgpa": 7.64,
+      "score": 63.54,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0967",
+      "attendance": 89,
+      "cgpa": 7.57,
+      "score": 54.37,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0968",
+      "attendance": 83,
+      "cgpa": 4.93,
+      "score": 59.57,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0969",
+      "attendance": 91,
+      "cgpa": 9.62,
+      "score": 56.24,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0970",
+      "attendance": 88,
+      "cgpa": 8.75,
+      "score": 58.92,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0971",
+      "attendance": 73,
+      "cgpa": 6.72,
+      "score": 64.03,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0972",
+      "attendance": 66,
+      "cgpa": 5.88,
+      "score": 51.13,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0973",
+      "attendance": 80,
+      "cgpa": 7.62,
+      "score": 58.19,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0974",
+      "attendance": 68,
+      "cgpa": 7.3,
+      "score": 60.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0975",
+      "attendance": 80,
+      "cgpa": 7.63,
+      "score": 51.31,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0976",
+      "attendance": 79,
+      "cgpa": 7.43,
+      "score": 52.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0977",
+      "attendance": 93,
+      "cgpa": 7.81,
+      "score": 51.65,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0978",
+      "attendance": 85,
+      "cgpa": 8.94,
+      "score": 51.38,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0979",
+      "attendance": 89,
+      "cgpa": 7.88,
+      "score": 51.34,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0980",
+      "attendance": 75,
+      "cgpa": 5.94,
+      "score": 57.22,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0981",
+      "attendance": 95,
+      "cgpa": 8.84,
+      "score": 56.8,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0982",
+      "attendance": 88,
+      "cgpa": 9.17,
+      "score": 59.69,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0983",
+      "attendance": 84,
+      "cgpa": 10.0,
+      "score": 54.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0984",
+      "attendance": 61,
+      "cgpa": 5.85,
+      "score": 47.76,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0985",
+      "attendance": 91,
+      "cgpa": 7.49,
+      "score": 60.67,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0986",
+      "attendance": 97,
+      "cgpa": 4.7,
+      "score": 45.11,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0987",
+      "attendance": 80,
+      "cgpa": 7.86,
+      "score": 65.36,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0988",
+      "attendance": 80,
+      "cgpa": 6.54,
+      "score": 64.01,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0989",
+      "attendance": 74,
+      "cgpa": 9.51,
+      "score": 53.12,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0990",
+      "attendance": 63,
+      "cgpa": 6.27,
+      "score": 61.85,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0991",
+      "attendance": 74,
+      "cgpa": 5.17,
+      "score": 49.43,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0992",
+      "attendance": 96,
+      "cgpa": 6.63,
+      "score": 58.94,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0993",
+      "attendance": 90,
+      "cgpa": 4.83,
+      "score": 58.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0994",
+      "attendance": 72,
+      "cgpa": 8.1,
+      "score": 58.63,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0995",
+      "attendance": 74,
+      "cgpa": 4.72,
+      "score": 50.51,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0996",
+      "attendance": 100,
+      "cgpa": 7.23,
+      "score": 56.99,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0997",
+      "attendance": 69,
+      "cgpa": 4.71,
+      "score": 60.44,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0998",
+      "attendance": 72,
+      "cgpa": 6.82,
+      "score": 45.72,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU0999",
+      "attendance": 75,
+      "cgpa": 9.17,
+      "score": 49.58,
+      "status": "NOT READY"
+    },
+    {
+      "student_id": "STU1000",
+      "attendance": 66,
+      "cgpa": 7.63,
+      "score": 48.84,
+      "status": "NOT READY"
+    }
+  ]
+}
